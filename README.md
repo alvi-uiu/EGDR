@@ -89,11 +89,13 @@ docs/       project page (GitHub Pages)
 ## Citation
 
 ```bibtex
-@inproceedings{alvi2027egdr,
-  title     = {Entropy-Gated Dynamic Rectification for Object Hallucination in Large Vision-Language Models},
-  author    = {Alvi, Riasad and Shuvo, Md. Asaduzzaman and Habib, Md. Ahashan and Sayeedi, Md. Faiyaz Abdullah},
-  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
-  year      = {2027}
+@InProceedings{Alvi_2027_WACV,
+    author    = {Alvi, Riasad and Shuvo, Md. Asaduzzaman and Habib, Md. Ahashan and Sayeedi, Md. Faiyaz Abdullah},
+    title     = {Entropy-Gated Dynamic Rectification for Object Hallucination in Large Vision-Language Models},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+    month     = {January},
+    year      = {2027},
+    pages     = {1330-1340}
 }
 ```
 

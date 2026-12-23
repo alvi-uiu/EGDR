@@ -204,7 +204,7 @@
       position: relative; max-width: 780px; margin: 0 auto;
       background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
     }
-    .bibtex pre {
+    .bibtex pre { white-space: pre-wrap; overflow-wrap: anywhere;
       margin: 0; padding: 22px 24px; overflow-x: auto;
       font-family: var(--mono); font-size: 13px; line-height: 1.6; text-align: left;
     }
@@ -522,14 +522,13 @@
     <h2>Citation</h2>
     <div class="bibtex">
       <button class="copy" type="button" id="copy-bib">Copy</button>
-<pre id="bib">@inproceedings{alvi2027egdr,
-  title     = {Entropy-Gated Dynamic Rectification for Object Hallucination
-               in Large Vision-Language Models},
-  author    = {Alvi, Riasad and Shuvo, Md. Asaduzzaman and Habib, Md. Ahashan
-               and Sayeedi, Md. Faiyaz Abdullah},
-  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications
-               of Computer Vision (WACV)},
-  year      = {2027}
+<pre id="bib">@InProceedings{Alvi_2027_WACV,
+    author    = {Alvi, Riasad and Shuvo, Md. Asaduzzaman and Habib, Md. Ahashan and Sayeedi, Md. Faiyaz Abdullah},
+    title     = {Entropy-Gated Dynamic Rectification for Object Hallucination in Large Vision-Language Models},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+    month     = {January},
+    year      = {2027},
+    pages     = {1330-1340}
 }</pre>
     </div>
   </section>
